@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Grade Form</title>
+</head>
+<body>
+
+    <h2>Student Grade Form</h2>
+<h2>Barok Fikadu <i>ATE/5341/16</i> </h2>
+
+    <form>
+        Student Name:
+        <input type="text" id="name">
+        <br><br>
+
+        Computer Organization and Architecture:<br>
+        <input type="number" id="coa">
+        <br><br>
+
+        Web Design:<br>
+        <input type="number" id="web">
+        <br><br>
+
+        Cybersecurity:<br>
+        <input type="number" id="cyber">
+        <br><br>
+
+        Computer Graphics:<br>
+        <input type="number" id="graphics">
+        <br><br>
+
+        <button type="button" onclick="checkGrade()">Submit</button>
+    </form>
+
+    
+
+    <script>
+
+        function checkGrade() {
+
+            var name = document.getElementById("name").value;
+            var coa = Number(document.getElementById("coa").value);
+            var web = Number(document.getElementById("web").value);
+            var cyber = Number(document.getElementById("cyber").value);
+            var graphics = Number(document.getElementById("graphics").value);
+
+            var result = "";
+
+            if (coa > 80) {
+                result += "Computer Organization: Great<br>";
+            }
+            else if (coa >= 60) {
+                result += "Computer Organization: Good<br>";
+            }
+            else if (coa < 30) {
+                result += "Computer Organization: Very Bad<br>";
+            }
+            else {
+                result += "Computer Organization: Bad<br>";
+            }
+
+            if (web > 80) {
+                result += "Web Design: Great<br>";
+            }
+            else if (web >= 60) {
+                result += "Web Design: Good<br>";
+            }
+            else if (web < 30) {
+                result += "Web Design: Very Bad<br>";
+            }
+            else {
+                result += "Web Design: Bad<br>";
+            }
+
+            if (cyber > 80) {
+                result += "Cybersecurity: Great<br>";
+            }
+            else if (cyber >= 60) {
+                result += "Cybersecurity: Good<br>";
+            }
+            else if (cyber < 30) {
+                result += "Cybersecurity: Very Bad<br>";
+            }
+            else {
+                result += "Cybersecurity: Bad<br>";
+            }
+
+            if (graphics > 80) {
+                result += "Computer Graphics: Great<br>";
+            }
+            else if (graphics >= 60) {
+                result += "Computer Graphics: Good<br>";
+            }
+            else if (graphics < 30) {
+                result += "Computer Graphics: Very Bad<br>";
+            }
+            else {
+                result += "Computer Graphics: Bad<br>";
+            }
+
+            document.getElementById("result").innerHTML =
+                "Student Name: " + name + "<br><br>" + result;
+
+        }
+
+    </script>
+<h3 id="result"></h3>
+</body>
+</html>
